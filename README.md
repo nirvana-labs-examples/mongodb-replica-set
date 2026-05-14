@@ -195,3 +195,7 @@ terraform destroy
 - [MongoDB Replica Set Documentation](https://www.mongodb.com/docs/manual/replication/)
 - [MongoDB Security Checklist](https://www.mongodb.com/docs/manual/administration/security-checklist/)
 - [Nirvana Labs Documentation](https://docs.nirvanalabs.io)
+
+## License
+
+Apache 2.0 — see [LICENSE](LICENSE.md).
